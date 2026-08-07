@@ -6,6 +6,7 @@
 
 <br>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-4FD1C5?style=for-the-badge&logo=vercel&logoColor=0b0f1a)](https://wasiif.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wasif-ahmd/)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/wasi_f)
 [![University](https://img.shields.io/badge/BGSBU-Rajouri-0f766e?style=for-the-badge)](https://www.bgsbu.ac.in/developers)
@@ -17,6 +18,8 @@
 ### 👋 About
 
 I build backend systems — from my university's official website to a full inventory management app. Currently sharpening my hardware side too: heading to IISc Bangalore this August for a government-sponsored semiconductor fabrication program.
+
+**📄 Full portfolio & resume:** [wasiif.github.io →](https://wasiif.github.io)
 
 **🎓 Education:** IMCA, Baba Ghulam Shah Badshah University · 2022–2027 · CGPA **7.74**
 
@@ -44,6 +47,16 @@ I build backend systems — from my university's official website to a full inve
 ### 🛠️ Stack
 
 <img src="https://skillicons.dev/icons?i=php,nodejs,csharp,cpp,python,js,mysql,bootstrap,git" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f766e,100:2E9EF7&height=3" />
+
+### 🎖️ GitHub Achievements
+
+<p align="center">
+<a href="https://github.com/wasiif?achievement=pull-shark&tab=achievements"><img width="64" src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark" /></a>
+<a href="https://github.com/wasiif?achievement=pair-extraordinaire&tab=achievements"><img width="64" src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" alt="Pair Extraordinaire" /></a>
+<a href="https://github.com/wasiif?achievement=quickdraw&tab=achievements"><img width="64" src="https://github.githubassets.com/assets/quickdraw-default--light-8f798b35341a.png" alt="Quickdraw" /></a>
+</p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f766e,100:2E9EF7&height=3" />
 
