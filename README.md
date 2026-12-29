@@ -53,6 +53,7 @@ I build backend systems — from my university's official website to a full inve
 ### 🎖️ GitHub Achievements
 
 <p align="center">
+<a href="https://github.com/wasiif?achievement=yolo&tab=achievements"><img width="64" src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" alt="Yolo" /></a>
 <a href="https://github.com/wasiif?achievement=pull-shark&tab=achievements"><img width="64" src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark" /></a>
 <a href="https://github.com/wasiif?achievement=pair-extraordinaire&tab=achievements"><img width="64" src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" alt="Pair Extraordinaire" /></a>
 <a href="https://github.com/wasiif?achievement=quickdraw&tab=achievements"><img width="64" src="https://github.githubassets.com/assets/quickdraw-default--light-8f798b35341a.png" alt="Quickdraw" /></a>
