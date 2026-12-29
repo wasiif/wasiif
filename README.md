@@ -19,7 +19,7 @@
 
 I build backend systems — from my university's official website to a full inventory management app. Currently sharpening my hardware side too.
 
-**📄 Full portfolio & resume:** [wasiif.github.io →](https://wasiif.github.io)
+**📄 Full portfolio & resume:** [wasiif →](https://wasiif.tech)
 
 **🎓 Education:** IMCA, Baba Ghulam Shah Badshah University · 2022–2027 · CGPA **7.76**
 
