@@ -17,11 +17,11 @@
 
 ### 👋 About
 
-I build backend systems — from my university's official website to a full inventory management app. Currently sharpening my hardware side too: heading to IISc Bangalore this August for a government-sponsored semiconductor fabrication program.
+I build backend systems — from my university's official website to a full inventory management app. Currently sharpening my hardware side too.
 
 **📄 Full portfolio & resume:** [wasiif.github.io →](https://wasiif.github.io)
 
-**🎓 Education:** IMCA, Baba Ghulam Shah Badshah University · 2022–2027 · CGPA **7.74**
+**🎓 Education:** IMCA, Baba Ghulam Shah Badshah University · 2022–2027 · CGPA **7.76**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f766e,100:2E9EF7&height=3" />
 
@@ -36,10 +36,10 @@ I build backend systems — from my university's official website to a full inve
 ### 🚀 Projects
 
 <table>
-<tr><td><b><a href="https://github.com/wasiif/IMS">IMS</a></b></td><td>Inventory management — auth, CRUD, stock-aware sales</td></tr>
-<tr><td><b><a href="https://github.com/wasiif/NumericalAnalysis">NumericalAnalysis</a></b></td><td>Root-finding, interpolation, integration methods</td></tr>
-<tr><td><b><a href="https://github.com/wasiif/calculator1">calculator1</a></b></td><td>Windows Forms calculator</td></tr>
-<tr><td><b><a href="https://github.com/wasiif/Python-Fun-Projects">Python-Fun-Projects</a></b></td><td>Core Python practice programs</td></tr>
+<tr><td><b><a href="https://github.com/wasiif/kradle">Kradle</a></b></td><td>Kradle </td></tr>
+<tr><td><b><a href="https://github.com/wasiif/just-us">Just US</a></b></td><td>node js</td></tr>
+<tr><td><b><a href="https://github.com/wasiif/internalAssessmentPortal">Internal Asssessment Portal</a></b></td><td>ASP.NET, web forms</td></tr>
+<tr><td><b><a href="https://github.com/wasiif/IMS">IMS</a></b></td><td>PHP</td></tr>
 </table>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f766e,100:2E9EF7&height=3" />
@@ -69,7 +69,7 @@ I build backend systems — from my university's official website to a full inve
 
 <div align="center">
 <br>
-📧 Open to software engineering roles — reach me on <a href="https://www.linkedin.com/in/wasif-ahmd/">LinkedIn</a> or <a href="https://t.me/wasi_f">Telegram</a>.
+📧 Reach me on <a href="https://www.linkedin.com/in/wasif-ahmd/">LinkedIn</a> or <a href="https://t.me/wasi_f">Telegram</a>.
 <br><br>
 <img src="https://komarev.com/ghpvc/?username=wasiif&label=Profile%20Views&color=2E9EF7&style=flat-square" />
 </div>
